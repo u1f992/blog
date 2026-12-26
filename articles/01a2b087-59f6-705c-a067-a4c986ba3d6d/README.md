@@ -80,3 +80,5 @@ FOOBAR="$(secret-tool lookup name foobar)"
 ```
 export FOOBAR
 ```
+
+![](./libsecret_gnome_keyring_seahorse_architecture_neutral.svg)
