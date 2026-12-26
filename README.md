@@ -170,3 +170,5 @@
 - [Windows To Go（Rufus）](articles/01a1bf00-e98c-74e3-a59d-bf2fd3bd21b6/README.md)
 - [「エキマテ」レビュー](articles/01a1e2a5-f3a8-773e-9907-a69d89ff4269/README.md)
 - [Dockerfileを使わない手抜きビルド](articles/01a20c0b-acd4-7039-9ba1-d2a340a4db6c/README.md)
+- [imageRUNNER ADVANCE DX C3935FのLinux用ドライバ](articles/01a21b13-0706-76e6-8462-16633e39b634/README.md)
+- [シークレットをlibsecretで管理する](articles/01a2b087-59f6-705c-a067-a4c986ba3d6d/README.md)
