@@ -172,3 +172,4 @@
 - [Dockerfileを使わない手抜きビルド](articles/01a20c0b-acd4-7039-9ba1-d2a340a4db6c/README.md)
 - [imageRUNNER ADVANCE DX C3935FのLinux用ドライバ](articles/01a21b13-0706-76e6-8462-16633e39b634/README.md)
 - [シークレットをlibsecretで管理する](articles/01a2b087-59f6-705c-a067-a4c986ba3d6d/README.md)
+- [ファン・ポンプ設定の最適化](articles/01a2b103-048b-775f-9b20-d0234445f7f6/README.md)
